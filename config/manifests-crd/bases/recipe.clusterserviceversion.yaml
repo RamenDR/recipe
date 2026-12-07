@@ -5,6 +5,7 @@ metadata:
     alm-examples: '[]'
     capabilities: Basic Install
     operators.operatorframework.io/operator-type: standalone
+    operatorframework.io/suggested-namespace: openshift-dr-system
   name: recipe.v0.0.0
   namespace: placeholder
 spec:
